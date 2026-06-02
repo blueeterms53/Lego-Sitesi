@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lego Technic</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            /* Harf hatası düzeltildi: teknik arka plan.jpg yapıldı */
+            background-image: url('teknik arka plan.jpg');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* HEADER */
+        header{
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 18px 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        nav{
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        nav a{
+            color: #222;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover{
+            color: #d11a2a;
+        }
+
+        /* ANA İÇERİK DÜZENİ */
+        .main-content{
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 140px 20px 50px;
+        }
+
+        .page-wrapper {
+            display: flex;
+            gap: 30px;
+            max-width: 1000px;
+            width: 95%;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        /* SOL KUTU (RESİM ALANI) */
+        .image-container {
+            background-color: rgba(255, 255, 255, 0.92);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            width: 35%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .image-caption {
+            margin-top: 15px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        /* SAĞ KUTU (METİN ALANI) */
+        .container{
+            background-color: rgba(255,255,255,0.92);
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            width: 65%;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .container h1{
+            color: #e65c00; 
+            font-size: 34px;
+            margin-bottom: 20px;
+        }
+
+        .container p{
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .container a{
+            color: #0066cc;
+            font-size: 16px;
+            word-break: break-word;
+        }
+
+        .container a:hover{
+            color: #d11a2a;
+        }
+
+        .extra-text{
+            margin-top: 25px;
+            font-weight: bold;
+            color: #2d2d2d;
+        }
+
+        /* FOOTER */
+        footer{
+            width: 100%;
+            background-color: rgba(0,0,0,0.85);
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 14px;
+            margin-top: auto;
+        }
+
+        /* MOBİL UYUM */
+        @media(max-width: 768px){
+            .page-wrapper {
+                flex-direction: column;
+                align-items: center;
+            }
+            .image-container, .container {
+                width: 100%;
+            }
+            .container h1{
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="art.html">Lego Art</a>
+            <a href="teknik.html">Lego Technic</a>
+            <a href="botanilk.html">Lego Botanicals</a>
+            <a href="starwars.html">Lego Star Wars</a>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <div class="page-wrapper">
+
+            <div class="image-container">
+                <img src="araba.jpg" alt="Lego Technic Araba">
+                <p class="image-caption">Örnek Bir Resim</p>
+            </div>
+
+            <div class="container">
+                <h1>Lego Technic Serisi Tanıtım Sayfası</h1>
+                <p>Daha detaylı bilgi için Lego'nun resmi sitesini ziyaret edebilirsiniz.</p>
+                
+                <a href="https://lego.tr/themes/technic?gclsrc=aw.ds&&utm_source=google&gad_source=1&gad_campaignid=23213807209&gbraid=0AAAABAVAu-vz5WMfpPSdRWJVEQ0YAV8gv&gclid=Cj0KCQjw_vnQBhCxARIsADcZyxJjFIXUllbaKI8tpub1PwlaXr41G5h7qhOK30Vw4xcZYsd-knH9y1QaAn_UEALw_wcB" target="_blank">
+                    Lego Technic Koleksiyonu Sitesini Ziyaret Et
+                </a>
+                
+                <p class="extra-text">
+                    Mekanik ve araba ilginiz varsa, bu seriye bir göz atabilirsiniz.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        Bu sitenin bütün hakları bu sitenin geliştiricisi Berra Ersin'e aittir.
+    </footer>
+
+</body>
+</html>
