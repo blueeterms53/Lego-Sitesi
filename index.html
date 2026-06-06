@@ -180,6 +180,7 @@
             <a href="teknik.html">Lego Technic</a>
             <a href="botanilk.html">Lego Botanicals</a>
             <a href="starwars.html">Lego Star Wars</a>
+            <a href="sorular.html" style="color: #d11a2a;">Sıkça Sorulan Sorular</a>
         </nav>
     </header>
 
@@ -192,7 +193,7 @@
                 type="text" 
                 class="search-input" 
                 id="aramaKutusu"
-                placeholder="Örn: Lego Art, Lego Technic, Lego Botanicals..."
+                placeholder="Örn: Lego Art, Lego Technic, Sorular..."
             >
 
             <button id="araBtn" class="btn-stil">Ara</button>
@@ -223,6 +224,10 @@
             else if(arama === "lego star wars"){
                 window.location.href = "starwars.html";
             }
+            // SSS Arama Koşulu Eklendi
+            else if(arama === "sorular" || arama === "sss" || arama === "sıkça sorulan sorular"){
+                window.location.href = "sorular.html";
+            }
             else{
                 alert("Aradığınız kategori bulunamadı!");
             }
@@ -232,15 +237,12 @@
         const renkBtn = document.getElementById("renkBtn");
 
         renkBtn.addEventListener("click", function(){
-            // Arka plandaki resmi kaldırıyoruz ki renk tamamen görünür olsun
             document.body.style.backgroundImage = "none"; 
 
-            // Rastgele RGB renk kodları üretme
             let r = Math.floor(Math.random() * 256);
             let g = Math.floor(Math.random() * 256);
             let b = Math.floor(Math.random() * 256);
 
-            // Rengi body'e uyguluyoruz
             document.body.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
         });
     </script>
